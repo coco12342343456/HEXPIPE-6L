@@ -7,6 +7,7 @@ using System.Threading.Tasks;
 /// <summary>
 /// HEXPIPE-6L: Zero-GC 48-bit (6-Byte) 6-Lane Bit-Packed Telemetry & Fan-In Core.
 /// Layout: [L0:6b][L1:6b][L2:6b][L3:6b][L4:6b][L5:XOR_Shield:6b][SessionKey:12b] = 48 bits (6 bytes).
+/// Signed: jk
 /// </summary>
 public struct HexPipe6L
 {
