@@ -51,4 +51,10 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /optimize+ /out:
 ```
 
 ---
+
+## 4. License & Disclaimer (Free Public Release / No Liability)
+* **Free & Open for Everyone (MIT License):** This project is released **100% free as a public community resource** — anyone may use, copy, modify, merge, publish, distribute, and build upon it freely.
+* **No Warranty / No Liability ("AS IS"):** THIS SOFTWARE IS PROVIDED **"AS IS"**, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR (`jk`) BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. Use at your own risk.
+
+---
 *Signed: **jk***
